@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JavaScript 50 Practice Tasks</title>
+
+<link id="styleSwitcher" rel="stylesheet" href="style1.css">
+
+<style>
+body{
+font-family:Arial;
+padding:20px
+}
+section{
+margin-bottom:20px
+}
+button{
+margin:5px
+}
+footer{
+background:#ddd;
+padding:10px
+}
+.sidebar{
+width:200px;
+background:#ccc;
+height:100px
+}
+.three-flex{
+display:flex;
+gap:10px
+}
+.three-flex div{
+flex:1;
+background:#eee;
+padding:10px
+}
+table{
+border:1px solid
+}
+.hidden{
+display:none
+}
+
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+
+<section>
+     <h1>1.Create a webpage and display a random quote when it loads.</h1>
+<h1 class="t1">Random Quote</h1>
+<p class="quote"></p>
+</section>
+<hr>
+
+<!-- 2 -->
+<section>
+<h1 class="t2">2.Change Text Color</h1>
+<p class="colorText">Click me</p>
+</section>
+<hr>
+
+<!-- 3 -->
+<section>
+<h1 class="t3">3.Input Click Count</h1>
+<input class="clickInput">
+<p class="clickCount">0</p>
+</section>
+<hr>
+
+<!-- 4 -->
+<section>
+<h1 class="t4"4.>Current Hour</h1>
+<p class="hour"></p>
+</section>
+<hr>
+
+<!-- 5 -->
+<section>
+<h1 class="t5">5.Toggle Underline</h1>
+<p class="underlineText">Underline Me</p>
+<button class="underlineBtn">Toggle</button>
+</section>
+<hr>
+
+<!-- 6 -->
+<section class="lastSection">
+<h1 class="t6">6.Change Last Section BG</h1>
+<button class="bgLast">Change</button>
+</section>
+<hr>
+
+<!-- 7 -->
+<section>
+<h1 class="t7">7.Paragraph Count</h1>
+<p class="paraCount"></p>
+</section>
+<hr>
+
+<!-- 8 -->
+<section>
+<h1 class="t8">8.Input Length</h1>
+<input class="lenInput">
+<p class="lenShow"></p>
+</section>
+<hr>
+
+<!-- 9 -->
+<section>
+<h1 class="t9">9.Hide Last List Item</h1>
+<ul class="list1"><li>A</li><li>B</li><li>C</li></ul>
+<button class="hideLastLi">Hide</button>
+</section>
+<hr>
+
+<!-- 10 -->
+<section>
+<h1 class="t10">10.Window Width</h1>
+<p class="widthShow"></p>
+</section>
+<hr>
+
+<!-- 11 -->
+<section>
+<h1 class="t11">11.Line Height</h1>
+<p class="linePara">Text line height</p>
+</section>
+<hr>
+
+<!-- 12 -->
+<section>
+<h1 class="t12">12.Number Key Press</h1>
+<input class="numKey">
+<p class="numMsg"></p>
+</section>
+<hr>
+
+<!-- 13 -->
+<section>
+<h1 class="t13">13.Font Style Links</h1>
+<a href="#">Link1</a>
+<button class="linkStyle">Change</button>
+</section>
+<hr>
+
+<!-- 14 -->
+<section>
+<h1 class="t14">14.Radio Count</h1>
+<input type="radio"><input type="radio">
+<p class="radioCount"></p>
+</section>
+<hr>
+
+<!-- 15 -->
+<section>
+<h1 class="t15">15.Toggle Footer</h1>
+<button class="footerToggle">Toggle</button>
+</section>
+<footer class="foot">Footer</footer>
+<hr>
+
+<!-- 16 -->
+<section>
+<h1 class="t16">16.Disable Form Submit</h1>
+<form class="form1">
+<input required>
+<button>Submit</button>
+</form>
+</section>
+<hr>
+
+<!-- 17 -->
+<section>
+<h1 class="t17">17.Random Border</h1>
+<div class="borderBox" style="border:2px solid black">Box</div>
+<button class="borderBtn">Change</button>
+</section>
+<hr>
+
+<!-- 18 -->
+<section>
+<h1 class="t18">18.Protocol</h1>
+<p class="protocol"></p>
+</section>
+<hr>
+
+<!-- 19 -->
+<section>
+<h1 class="t19">19.Clear Textareas</h1>
+<textarea></textarea>
+<button class="clearTa">Clear</button>
+</section>
+<hr>
+
+<!-- 20 -->
+<section>
+<h1 class="t20">20.Text Transform</h1>
+<p class="transformText">change me</p>
+</section>
+<hr>
+
+<!-- 21 -->
+<section>
+<h1 class="t21">21.Header BG</h1>
+<button class="headerBg">Change</button>
+</section>
+<hr>
+
+<!-- 22 -->
+<section>
+<h1 class="t22">22.Total List Items</h1>
+<p class="liCount"></p>
+</section>
+<hr>
+
+<!-- 23 -->
+<section>
+<h1 class="t23">23.Caps Lock</h1>
+<input class="capsInput">
+<p class="capsMsg"></p>
+</section>
+<hr>
+
+<!-- 24 -->
+<section>
+<h1 class="t24">24.Hide Buttons</h1>
+<button class="hideBtns">Hide All</button>
+</section>
+<hr>
+
+<!-- 25 -->
+<section>
+<h1 class="t25">25.Double Click</h1>
+<p class="dblMsg"></p>
+</section>
+<hr>
+
+<!-- 26 -->
+<section>
+<h1 class="t26">26.lowercase Validation</h1>
+<input class="lowerInput">
+</section>
+<hr>
+
+<!-- 27 -->
+<section>
+<h1 class="t27">27.Save to LocalStorage</h1>
+<input class="saveInput">
+<button class="saveBtn">Save</button>
+</section>
+<hr>
+
+<!-- 28 -->
+<section>
+<h1 class="t28">28.Visible Elements</h1>
+<p class="visibleCount"></p>
+</section>
+<hr>
+
+<!-- 29 -->
+<section>
+<h1 class="t29">29.Toggle Input Outline</h1>
+<button class="outlineBtn">Toggle</button>
+</section>
+<hr>
+
+<!-- 30 -->
+<section>
+<h1 class="t30">30.Page Visits</h1>
+<p class="visitCount"></p>
+</section>
+<hr>
+
+<!-- 31 -->
+<section>
+<h1 class="t31">31.Remove Duplicates</h1>
+<ul class="dupList"><li>1</li><li>1</li><li>2</li></ul>
+<button class="removeDup">Remove</button>
+</section>
+<hr>
+
+<!-- 32 -->
+<section>
+<h1 class="t32">32.Leap Year</h1>
+<input class="yearInput">
+<p class="yearMsg"></p>
+</section>
+<hr>
+
+<!-- 33 -->
+<section>
+<h1 class="t33">33.Switch CSS</h1>
+<button class="switchCss">Switch</button>
+</section>
+<hr>
+
+<!-- 34 -->
+<section>
+<h1 class="t34">34.Page Visibility</h1>
+<p class="visMsg"></p>
+</section>
+<hr>
+
+<!-- 35 -->
+<section>
+<h1 class="t35">35.Disable Submit Until Filled</h1>
+<form class="form2">
+<input required>
+<button disabled>Submit</button>
+</form>
+</section>
+<hr>
+
+<!-- 36 -->
+<section>
+<h1 class="t36">36.Replace Paragraph Text</h1>
+<button class="replaceBtn">Replace</button>
+</section>
+<hr>
+
+<!-- 37 -->
+<section>
+<h1 class="t37">37.Total Textarea Characters</h1>
+<textarea class="ta1"></textarea>
+<textarea class="ta2"></textarea>
+<p class="taCount"></p>
+</section>
+<hr>
+
+<!-- 38 -->
+<section>
+<h1 class="t38">38.Freeze Scroll</h1>
+<button class="scrollBtn">Toggle</button>
+</section>
+<hr>
+
+<!-- 39 -->
+<section>
+<h1 class="t39">39.Before Close</h1>
+</section>
+<hr>
+
+<!-- 40 -->
+<section>
+<h1 class="t40">40.Flex Layout</h1>
+<div class="three-flex">
+<div>One</div><div>Two</div><div>Three</div>
+</div>
+</section>
+<hr>
+
+<!-- 41 -->
+<section>
+<h1 class="t41">41.Read Only</h1>
+<input class="roInput">
+<button class="roBtn">Toggle</button>
+</section>
+<hr>
+
+<!-- 42 -->
+<section>
+<h1 class="t42">42.Camel Case</h1>
+<input class="camelInput">
+<p class="camelOut"></p>
+</section>
+<hr>
+
+<!-- 43 -->
+<section>
+<h1 class="t43">43.Highlight Hover</h1>
+<button class="hoverBtn">Enable</button>
+</section>
+<hr>
+
+<!-- 44 -->
+<section>
+<h1 class="t44">44.Internet Status</h1>
+<p class="netMsg"></p>
+</section>
+<hr>
+
+<!-- 45 -->
+<section>
+<h1 class="t45">45.Select Input Text</h1>
+<input class="selectInput" value="Select me">
+<button class="selectBtn">Select</button>
+</section>
+<hr>
+
+<!-- 46 -->
+<section>
+<h1 class="t46">46.Disabled Elements</h1>
+<p class="disabledCount"></p>
+</section>
+<hr>
+
+<!-- 47 -->
+<section>
+<h1 class="t47">47.Toggle Tables</h1>
+<table><tr><td>Table</td></tr></table>
+<button class="tableToggle">Toggle</button>
+</section>
+<hr>
+
+<!-- 48 -->
+<section>
+<h1 class="t48">48.Sidebar</h1>
+<div class="sidebar">Sidebar</div>
+</section>
+<hr>
+
+<!-- 49 -->
+<section>
+<h1 class="t49">49.Confirm Delete</h1>
+<button class="deleteBtn">Delete</button>
+</section>
+<hr>
+
+<!-- 50 -->
+<section>
+<h1 class="t50">50.Change Language</h1>
+<button class="langBtn">Change</button>
+</section>
+
+<script>
+document.querySelector(".quote").textContent=["Stay strong","Keep going","Never quit"][Math.floor(Math.random()*3)];
+
+document.querySelector(".colorText").onclick=e=>e.target.style.color="red";
+
+let c=0;document.querySelector(".clickInput").onclick=()=>document.querySelector(".clickCount").textContent=++c;
+
+document.querySelector(".hour").textContent=new Date().getHours();
+
+document.querySelector(".underlineBtn").onclick=()=>{let p=document.querySelector(".underlineText");p.style.textDecoration=p.style.textDecoration?"":"underline"};
+
+document.querySelector(".bgLast").onclick=()=>document.querySelector(".lastSection").style.background="yellow";
+
+document.querySelector(".paraCount").textContent=document.querySelectorAll("p").length;
+
+document.querySelector(".lenInput").oninput=e=>document.querySelector(".lenShow").textContent=e.target.value.length;
+
+document.querySelector(".hideLastLi").onclick=()=>document.querySelector(".list1 li:last-child").style.display="none";
+window.onresize=()=>document.querySelector(".widthShow").textContent=window.innerWidth;
+
+document.querySelector(".linePara").style.lineHeight="2";
+
+document.querySelector(".numKey").onkeypress=e=>{if(!isNaN(e.key))document.querySelector(".numMsg").textContent="Number pressed"};
+
+document.querySelector(".linkStyle").onclick=()=>document.querySelectorAll("a").forEach(a=>a.style.fontStyle="italic");
+
+document.querySelector(".radioCount").textContent=document.querySelectorAll("input[type=radio]").length;
+
+document.querySelector(".footerToggle").onclick=()=>document.querySelector(".foot").classList.toggle("hidden");
+
+document.querySelector(".form1").onsubmit=e=>e.preventDefault();
+
+document.querySelector(".borderBtn").onclick=()=>document.querySelector(".borderBox").style.borderColor="#"+Math.random().toString(16).slice(2,8);
+
+document.querySelector(".protocol").textContent=location.protocol;
+
+document.querySelector(".clearTa").onclick=()=>document.querySelectorAll("textarea").forEach(t=>t.value="");
+
+document.querySelector(".transformText").style.textTransform="uppercase";
+
+document.querySelector(".liCount").textContent=document.querySelectorAll("li").length;
+
+document.querySelector(".capsInput").onkeyup=e=>document.querySelector(".capsMsg").textContent=e.getModifierState("CapsLock")?"Caps ON":"";
+
+document.querySelector(".hideBtns").onclick=()=>document.querySelectorAll("button").forEach(b=>b.style.display="none");
+
+document.body.ondblclick=()=>document.querySelector(".dblMsg").textContent="Double Clicked";
+
+document.querySelector(".lowerInput").oninput=e=>e.target.value=e.target.value.replace(/[^a-z]/g,"");
+
+document.querySelector(".saveBtn").onclick=()=>localStorage.setItem("text",document.querySelector(".saveInput").value);
+
+document.querySelector(".visitCount").textContent=(localStorage.visits=++localStorage.visits||1);
+
+document.querySelector(".removeDup").onclick=()=>{let u=[...new Set([...document.querySelectorAll(".dupList li")].map(li=>li.textContent))];document.querySelector(".dupList").innerHTML=u.map(x=>`<li>${x}</li>`).join("")}
+
+document.querySelector(".yearInput").oninput=e=>document.querySelector(".yearMsg").textContent=(e.target.value%4==0)?"Leap":"Not Leap";
+
+document.addEventListener("visibilitychange",()=>document.querySelector(".visMsg").textContent="Visibility changed");
+
+document.querySelector(".form2 input").oninput=e=>document.querySelector(".form2 button").disabled=!e.target.value;
+
+
+document.querySelector(".replaceBtn").onclick=()=>document.querySelectorAll("p").forEach(p=>p.textContent="Replaced");
+
+document.querySelectorAll("textarea").forEach(t=>t.oninput=()=>document.querySelector(".taCount").textContent=[...document.querySelectorAll("textarea")].reduce((a,b)=>a+b.value.length,0));
+
+document.querySelector(".scrollBtn").onclick=()=>document.body.style.overflow=document.body.style.overflow?"":"hidden";
+
+window.onbeforeunload=()=>true;
+
+document.querySelector(".roBtn").onclick=()=>document.querySelector(".roInput").readOnly=!document.querySelector(".roInput").readOnly;
+
+document.querySelector(".camelInput").oninput=e=>document.querySelector(".camelOut").textContent=e.target.value.replace(/[-_ ](.)/g,(m,g)=>g.toUpperCase());
+
+window.onoffline=()=>document.querySelector(".netMsg").textContent="Offline";
+
+document.querySelector(".selectBtn").onclick=()=>document.querySelector(".selectInput").select();
+
+document.querySelector(".disabledCount").textContent=document.querySelectorAll(":disabled").length;
+
+
+document.querySelector(".tableToggle").onclick=()=>document.querySelector("table").classList.toggle("hidden");
+
+document.querySelector(".deleteBtn").onclick=()=>confirm("Delete?");
+
+document.querySelector(".langBtn").onclick=()=>document.documentElement.lang="ta";
+
+</script>
+
+</body>
+</html>
